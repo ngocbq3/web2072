@@ -6,6 +6,7 @@ import Content from "./components/Content.vue";
 import ProductCard from "./components/ProductCard.vue";
 import Component from "./components/Component.vue";
 import AdvandComponent from "./components/AdvandComponent.vue";
+import UserPage from "./components/UserPage.vue";
 
 import Child from "./components/Child.vue";
 
@@ -54,4 +55,7 @@ function handleDelete(id) {
       <h2>Tiêu đề cho footer</h2>
     </template>
   </AdvandComponent>
+
+  <!-- Slot scope -->
+  <UserPage />
 </template>

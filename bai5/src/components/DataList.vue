@@ -8,7 +8,7 @@ defineProps({
   <ul>
     <li v-for="(item, index) in items" :key="item.id">
       <!-- Định nghĩa slot và truyền dữ liệu ngược cho cha -->
-      <slot name="item" :item="item" :index="index">
+      <slot name="items" :item="item" :index="index">
         <!-- Dữ liệu mặc định trong slot -->
         <span>{{ item.name }}</span>
       </slot>

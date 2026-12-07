@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from "vue";
+import DataList from "./DataList.vue";
 
 const users = ref([
   { id: 1, name: "Bùi", isOnline: true },
@@ -9,3 +10,14 @@ const users = ref([
   { id: 5, name: "Thọ", isOnline: true },
 ]);
 </script>
+<template>
+  <DataList :items="users">
+    <template #items="{ item, index }">
+      <div>
+        <span>#{{ index + 1 }}</span>
+        <strong>{{ item.name }}</strong>
+        <span>{{ item.isOnline ? "Active" : "InActive" }}</span>
+      </div>
+    </template>
+  </DataList>
+</template>

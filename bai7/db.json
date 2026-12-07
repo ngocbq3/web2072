@@ -1,0 +1,109 @@
+
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Nguyễn Văn An",
+      "email": "an@gmail.com",
+      "password": "$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Trần Thị Bình",
+      "email": "binh@gmail.com",
+      "password": "$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+      "role": "user",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "createdAt": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Lê Minh Cường",
+      "email": "cuong@gmail.com",
+      "password": "$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+      "role": "user",
+      "avatar": "https://i.pravatar.cc/150?img=8",
+      "createdAt": "2026-12-03T08:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Công nghệ",
+      "slug": "cong-nghe",
+      "description": "Tin tức và kiến thức về công nghệ",
+      "status": true
+    },
+    {
+      "id": 2,
+      "name": "Lập trình",
+      "slug": "lap-trinh",
+      "description": "Kiến thức lập trình và phát triển phần mềm",
+      "status": true
+    },
+    {
+      "id": 3,
+      "name": "Du lịch",
+      "slug": "du-lich",
+      "description": "Kinh nghiệm và chia sẻ du lịch",
+      "status": true
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Tìm hiểu về trí tuệ nhân tạo AI",
+      "slug": "tim-hieu-ve-tri-tue-nhan-tao-ai",
+      "excerpt": "Khám phá những ứng dụng của AI trong cuộc sống.",
+      "content": "Trí tuệ nhân tạo đang phát triển mạnh mẽ và được ứng dụng trong nhiều lĩnh vực khác nhau.",
+      "thumbnail": "https://picsum.photos/800/450?random=1",
+      "userId": 1,
+      "categoryId": 1,
+      "status": "published",
+      "views": 120,
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Hướng dẫn học lập trình PHP cho người mới",
+      "slug": "huong-dan-hoc-lap-trinh-php",
+      "excerpt": "Lộ trình học PHP từ cơ bản đến nâng cao.",
+      "content": "PHP là một ngôn ngữ lập trình phía máy chủ được sử dụng phổ biến trong phát triển website.",
+      "thumbnail": "https://picsum.photos/800/450?random=2",
+      "userId": 2,
+      "categoryId": 2,
+      "status": "published",
+      "views": 85,
+      "createdAt": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Khám phá vẻ đẹp Đà Nẵng",
+      "slug": "kham-pha-ve-dep-da-nang",
+      "excerpt": "Những địa điểm du lịch nổi tiếng tại Đà Nẵng.",
+      "content": "Đà Nẵng là thành phố du lịch nổi tiếng với nhiều bãi biển đẹp và danh lam thắng cảnh.",
+      "thumbnail": "https://picsum.photos/800/450?random=3",
+      "userId": 3,
+      "categoryId": 3,
+      "status": "published",
+      "views": 56,
+      "createdAt": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Tìm hiểu về Laravel Framework",
+      "slug": "tim-hieu-ve-laravel-framework",
+      "excerpt": "Giới thiệu Laravel và các tính năng nổi bật.",
+      "content": "Laravel là framework PHP hỗ trợ xây dựng ứng dụng web theo mô hình MVC.",
+      "thumbnail": "https://picsum.photos/800/450?random=4",
+      "userId": 1,
+      "categoryId": 2,
+      "status": "draft",
+      "views": 0,
+      "createdAt": "2026-12-04T08:00:00.000Z"
+    }
+  ]
+}
