@@ -30,4 +30,20 @@ const router = createRouter({
   routes,
 })
 
+router.beforeEach((to) => {
+  //Lấy toke để kiểm tra xem người dùng đã đăng nhập chưa
+  const token = localStorage.getItem('access_token');
+  //Đổi kiểu
+  const isLoggedIn = Boolean(token);
+
+  //Người dùng chưa đăng nhập
+  if (to.meta.requiresAuth && !isLoggedIn) {
+    return {name:'login'}
+  }
+  //Đã đăng nhập
+  if (to.name == 'login' && isLoggedIn) {
+    return {name: 'dashboard'}
+  }
+})
+
 export default router

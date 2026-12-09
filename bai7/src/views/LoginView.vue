@@ -19,6 +19,8 @@ const handleLogin = async () => {
     console.log(res.data);
     localStorage.setItem("access_token", res.data.accessToken);
     localStorage.setItem("user", JSON.stringify(res.data.user));
+
+    router.push({ name: "dashboard" });
   } catch (err) {
     errorMessage.value = "Email hoặc mật khẩu không đúng";
   }
