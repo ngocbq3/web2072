@@ -5,7 +5,7 @@
       "id": 1,
       "name": "Nguyễn Văn An",
       "email": "an@gmail.com",
-      "password": "$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+      "password": "$2a$12$mRVI5D5nx9GGZtBvSl43cetzhyZE1DbB8TPnyF/vCP73tCPVU8Wq.",
       "role": "admin",
       "avatar": "https://i.pravatar.cc/150?img=12",
       "createdAt": "2026-12-01T08:00:00.000Z"
